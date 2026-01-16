@@ -1,3 +1,3 @@
 My portfolio
 
-viait here https://github.com/ankitdahiyabest-crypto/Myportfolio.git
+visit here https://github.com/ankitdahiyabest-crypto/Myportfolio.git
